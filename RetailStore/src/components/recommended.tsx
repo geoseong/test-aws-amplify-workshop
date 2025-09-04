@@ -1,3 +1,11 @@
+# RetailStore 디렉토리 생성
+mkdir ~/Workshop/RetailStore/RetailStore
+
+# .git을 제외한 모든 파일과 디렉토리를 이동
+# shopt -s dotglob: 숨김 파일도 포함하여 이동
+shopt -s dotglob
+mv ~/Workshop/RetailStore/!(.git|RetailStore) ~/Workshop/RetailStore/RetailStore/
+
 import { useState, useEffect } from 'react';
 import { generateClient } from 'aws-amplify/api';
 import { useBreakpointValue } from '@aws-amplify/ui-react';
