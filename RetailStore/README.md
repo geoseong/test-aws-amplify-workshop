@@ -1,4 +1,4 @@
-# RetailStore
+# RetailStore Project
 
 The RetailStore application is a fictitious application used in the [Amplify Core workshop](https://catalog.workshops.aws/amplify-core).
 
